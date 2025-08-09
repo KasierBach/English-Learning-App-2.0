@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { GraduationCap, BookOpen, Trophy, Users, Home, Search } from 'lucide-react'
+import { GraduationCap, BookOpen, Trophy, Users, Home as HomeIcon, Search } from 'lucide-react'
 import AuthSection from './components/AuthSection'
 import Dashboard from './components/Dashboard'
 import LanguageToggle from './components/LanguageToggle'
@@ -74,7 +74,7 @@ export default function Home() {
                       currentPage === 'home' ? 'bg-blue-700 text-white' : 'text-blue-100 hover:text-white hover:bg-blue-700'
                     }`}
                   >
-                    <Home className="h-4 w-4" />
+                    <HomeIcon className="h-4 w-4" />
                     <span>Trang chủ</span>
                   </button>
                   
